@@ -1,0 +1,41 @@
+INDEPENDENT REFERENCE CHECKS (Python; not R Shiny execution)
+PASS: SMA hand example
+PASS: EMA hand example
+PASS: Wilder RSI hand example
+PASS: Equality and true crossover semantics
+PASS: No cross across missing values
+PASS: AAPL 250 sorted unique OHLCV bars
+PASS: AAPL adjusted OHLC consistency
+PASS: AAPL 231 SMA values reconcile to Assignment 2 R results
+PASS: AAPL indicator warm-up and RSI range
+PASS: AAPL MACD histogram identity
+PASS: AAPL weekly OHLCV aggregation
+PASS: AAPL monthly OHLCV aggregation
+PASS: AAPL MA no premature flags and valid labels
+PASS: AAPL MACD no premature flags and valid labels
+PASS: AAPL RSI no premature flags and valid labels
+PASS: MSFT 250 sorted unique OHLCV bars
+PASS: MSFT adjusted OHLC consistency
+PASS: MSFT 231 SMA values reconcile to Assignment 2 R results
+PASS: MSFT indicator warm-up and RSI range
+PASS: MSFT MACD histogram identity
+PASS: MSFT weekly OHLCV aggregation
+PASS: MSFT monthly OHLCV aggregation
+PASS: MSFT MA no premature flags and valid labels
+PASS: MSFT MACD no premature flags and valid labels
+PASS: MSFT RSI no premature flags and valid labels
+PASS: KO 250 sorted unique OHLCV bars
+PASS: KO adjusted OHLC consistency
+PASS: KO 231 SMA values reconcile to Assignment 2 R results
+PASS: KO indicator warm-up and RSI range
+PASS: KO MACD histogram identity
+PASS: KO weekly OHLCV aggregation
+PASS: KO monthly OHLCV aggregation
+PASS: KO MA no premature flags and valid labels
+PASS: KO MACD no premature flags and valid labels
+PASS: KO RSI no premature flags and valid labels
+PASS: Three independent chart types exported
+
+36 checks passed.
+693 complete SMA values agree with saved Assignment 2 R results.
+R and Shiny unavailable in preparation environment. R runtime checks are provided in test_dashboard.R.
