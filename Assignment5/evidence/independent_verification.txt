@@ -1,0 +1,36 @@
+Independent Python reference check (not R runtime evidence)
+Source: saved Assignment 2 CSVs; 2025 dates.
+PASS: Simple moving average hand example
+PASS: EMA seed and recurrence hand example
+PASS: MACD hand example, all components
+PASS: Population standard deviation hand example
+PASS: Linear regression hand example
+PASS: Wilder RSI hand example
+PASS: StochRSI hand example
+PASS: RSI flat and monotonic
+PASS: Both directional crossing functions hand example
+PASS: AAPL data integrity (250 sorted unique dates, finite OHLCV)
+PASS: AAPL all 231 complete SMA windows match original Assignment 2 R output
+PASS: AAPL EMA recurrence
+PASS: AAPL latest SD20 independently from population variance
+PASS: AAPL latest regression independently from centered covariance
+PASS: AAPL RSI and StochRSI ranges and histogram identity
+PASS: AAPL warm-up alignment
+PASS: MSFT data integrity (250 sorted unique dates, finite OHLCV)
+PASS: MSFT all 231 complete SMA windows match original Assignment 2 R output
+PASS: MSFT EMA recurrence
+PASS: MSFT latest SD20 independently from population variance
+PASS: MSFT latest regression independently from centered covariance
+PASS: MSFT RSI and StochRSI ranges and histogram identity
+PASS: MSFT warm-up alignment
+PASS: KO data integrity (250 sorted unique dates, finite OHLCV)
+PASS: KO all 231 complete SMA windows match original Assignment 2 R output
+PASS: KO EMA recurrence
+PASS: KO latest SD20 independently from population variance
+PASS: KO latest regression independently from centered covariance
+PASS: KO RSI and StochRSI ranges and histogram identity
+PASS: KO warm-up alignment
+PASS: Weekly aggregation retains total volume and last closing price
+
+31 reference checks passed. 693 SMA points reconciled with prior R outputs.
+New R scripts not executed in this environment. Run test_indicators.R in RStudio.
