@@ -1,7 +1,7 @@
 # BDA400 Assignment 2 - Azhar Mohyuddin
 # AI Assistance Declaration: ChatGPT assisted with code drafting, documentation
 # and verification planning. Prompts: assignment instructions supplied to ChatGPT.
-# Source reviewed; local R execution and student verification are required.
+# RStudio execution completed; exported results independently checked.
 
 # Import each symbol separately from Yahoo Finance and keep named data frames.
 load_stock_data <- function(portfolio_file = "portfolio.txt",

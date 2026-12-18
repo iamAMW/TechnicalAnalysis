@@ -1,7 +1,7 @@
 # BDA400 Assignment 2 - Azhar Mohyuddin
 # AI Assistance Declaration: ChatGPT assisted with code drafting and layout.
-# Prompts: assignment instructions supplied to ChatGPT. Source reviewed;
-# local R execution and student verification are required.
+# Prompts: assignment instructions supplied to ChatGPT. RStudio execution
+# completed; exported results independently checked.
 
 # Run from the Assignment2 folder after installing quantmod and TTR.
 if (!file.exists("stock_functions.R") || !file.exists("portfolio.txt"))
